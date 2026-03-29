@@ -1,0 +1,8 @@
+server/
+server_dist/
+scripts/build.js
+drizzle/
+.local/
+attached_assets/
+/tmp/
+*.log

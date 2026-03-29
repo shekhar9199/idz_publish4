@@ -1,0 +1,5 @@
+Auto-fill new email on login screen after email verification
+- Store pending new email in AsyncStorage when verifyBeforeUpdateEmail is called
+- Expose pendingNewEmail and clearPendingEmail via AuthContext
+- Auto-fill login screen identifier field with pending email
+- Clear stored email after successful login or 15-min expiry

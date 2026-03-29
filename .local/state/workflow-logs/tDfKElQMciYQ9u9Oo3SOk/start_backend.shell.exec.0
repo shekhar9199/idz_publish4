@@ -1,0 +1,19 @@
+
+> expo-app@1.0.0 server:dev
+> NODE_ENV=development tsx server/index.ts
+
+[1G[0KInitializing Stripe schema...
+Stripe schema ready
+Failed to initialize Stripe: Error: Stripe development connection not found
+    at getCredentials [90m(/home/runner/workspace/[39mserver/stripeClient.ts:37:11[90m)[39m
+[90m    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)[39m
+    at async getStripeSecretKey [90m(/home/runner/workspace/[39mserver/stripeClient.ts:59:25[90m)[39m
+    at async getStripeSync [90m(/home/runner/workspace/[39mserver/stripeClient.ts:68:23[90m)[39m
+    at async initStripe [90m(/home/runner/workspace/[39mserver/index.ts:32:24[90m)[39m
+    at async <anonymous> [90m(/home/runner/workspace/[39mserver/index.ts:290:3[90m)[39m
+Serving static Expo files with dynamic manifest routing
+Development mode: proxying to Expo Metro bundler on port 8081
+Expo routing: Checking expo-platform header on / and /manifest
+express server serving on port 5000
+[HPM] GET / -> http://localhost:8081/ [200]
+[HPM] GET /node_modules/expo-router/entry.bundle?platform=web&dev=true&hot=false&lazy=true&transform.engine=hermes&transform.routerRoot=app&transform.reactCompiler=true&unstable_transformProfile=hermes-stable -> http://localhost:8081/node_modules/expo-router/entry.bundle?platform=web&dev=true&hot=false&lazy=true&transform.engine=hermes&transform.routerRoot=app&transform.reactCompiler=true&unstable_transformProfile=hermes-stable [200]
